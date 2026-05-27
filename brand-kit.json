@@ -1,0 +1,487 @@
+{
+  "brand": {
+    "name": "Fish N Bits",
+    "abbreviation": "FNB",
+    "tagline": "Navigators of Invisible Worlds",
+    "version": "1.0",
+    "released": "2026-05",
+    "repository": "https://github.com/FishNBits/branding"
+  },
+  "philosophy": {
+    "mission": "Fish N Bits connects people to stories, systems, and experiences that animate, splash, and inspire.",
+    "pillars": [
+      {
+        "id": "navigate",
+        "statement": "We navigate invisible worlds",
+        "description": "Stories that connect, traverse, and discover"
+      },
+      {
+        "id": "connect",
+        "statement": "We connect people and systems",
+        "description": "Bridging technologies, platforms, and communities"
+      },
+      {
+        "id": "create",
+        "statement": "We create living experiences",
+        "description": "Worlds and IP — living experiences that move, breathe, and inspire"
+      }
+    ],
+    "balance": {
+      "principle": "Authority + Warmth",
+      "description": "FNB should feel capable without feeling intimidating. The identity does not choose between opposing aesthetics but finds a balance. Modern without feeling cold. Technological without feeling overly technical. Confident without feeling aggressive. Future-facing without losing human connection."
+    }
+  },
+  "identity": {
+    "concept": "One Identity, Two Expressions",
+    "description": "FNB lives at the intersection of stories and infrastructure, bridging the physical and digital by combining movement with meaning. The stable foundation that creates trust and the living layer that creates emotional connection.",
+    "sides": {
+      "a-side": {
+        "name": "CURRENT",
+        "subtitle": "Structure / Signal",
+        "represents": ["Systems", "Business", "Partnerships", "Trust", "Infrastructure"],
+        "tone": "Clean, precise, human, quiet confidence. Capable without being cold.",
+        "metaphor": "The stable foundation",
+        "motionState": "Stable",
+        "motionDescription": "Subtle movement. Quiet intelligence. Always in control. Always in motion.",
+        "coreRule": "A-side builds trust.",
+        "applications": ["Website", "Investor decks", "Proposals", "Business cards", "Signage"],
+        "characterAttributes": [
+          {
+            "name": "Warm + Approachable",
+            "description": "Rounded geometry and generous spacing create a warm, human presence while maintaining confidence and clarity."
+          },
+          {
+            "name": "Balanced Personality",
+            "description": "A-side structure and trust. B-side frame with A-side confidence. Together they feel modern, capable, and human."
+          }
+        ]
+      },
+      "b-side": {
+        "name": "FLOW",
+        "subtitle": "Movement / Experience",
+        "represents": ["Story", "Participation", "Audiences", "Worldbuilding", "Curiosity"],
+        "tone": "Alive, responsive, expressive, discoverable. Wonder without chaos.",
+        "metaphor": "The living layer",
+        "motionState": "Drifting, environmental",
+        "motionDescription": "Movement that breathes. Traces that connect invisible worlds. Become alive.",
+        "coreRule": "B-side builds wonder.",
+        "applications": ["Events", "Social", "Motion systems", "Immersive environments", "Installations"],
+        "characterAttributes": [
+          {
+            "name": "Human-Centered",
+            "description": "Designed to feel inclusive, collaborative, and cultural. Invites audiences becoming part of the mission."
+          },
+          {
+            "name": "Future-Ready, Timeless",
+            "description": "Clean, minimal, and scalable — built to evolve with FNB platforms, partners, and new markets."
+          }
+        ]
+      }
+    }
+  },
+  "colors": {
+    "a-side": {
+      "name": "Structural Tones",
+      "description": "Neutral, structural tones. Soft whites, charcoal, neutral greens. Avoid oversaturation.",
+      "palette": [
+        {
+          "name": "Cream",
+          "token": "a-cream",
+          "hex": "#F3F2EE",
+          "rgb": "243, 242, 238",
+          "usage": "Primary background"
+        },
+        {
+          "name": "Fog",
+          "token": "a-fog",
+          "hex": "#ECEAE5",
+          "rgb": "236, 234, 229",
+          "usage": "Surface, secondary background"
+        },
+        {
+          "name": "Stone",
+          "token": "a-stone",
+          "hex": "#D4D1CB",
+          "rgb": "212, 209, 203",
+          "usage": "Borders, dividers, structural lines"
+        },
+        {
+          "name": "Slate",
+          "token": "a-slate",
+          "hex": "#4A4845",
+          "rgb": "74, 72, 69",
+          "usage": "Secondary text, labels"
+        },
+        {
+          "name": "Charcoal",
+          "token": "a-charcoal",
+          "hex": "#1A1918",
+          "rgb": "26, 25, 24",
+          "usage": "Primary text, headings, logo mark"
+        },
+        {
+          "name": "Sage",
+          "token": "a-sage",
+          "hex": "#8BA08B",
+          "rgb": "139, 160, 139",
+          "usage": "Neutral accent, structural highlights, subtle decoration"
+        },
+        {
+          "name": "Blush",
+          "token": "a-blush",
+          "hex": "#D946EF",
+          "rgb": "217, 70, 239",
+          "usage": "Logo wordmark accent, used sparingly"
+        }
+      ]
+    },
+    "b-side": {
+      "name": "Luminous Gradients",
+      "description": "Subtle, luminous gradients. Indigo to violet with ambient depth. Continuous, flowing organic. Avoid oversaturated neon.",
+      "palette": [
+        {
+          "name": "Void",
+          "token": "b-void",
+          "hex": "#080612",
+          "rgb": "8, 6, 18",
+          "usage": "Primary background"
+        },
+        {
+          "name": "Deep",
+          "token": "b-deep",
+          "hex": "#0D0A1C",
+          "rgb": "13, 10, 28",
+          "usage": "Surface, card backgrounds"
+        },
+        {
+          "name": "Indigo",
+          "token": "b-indigo",
+          "hex": "#1E1040",
+          "rgb": "30, 16, 64",
+          "usage": "Mid tone, containers"
+        },
+        {
+          "name": "Violet",
+          "token": "b-violet",
+          "hex": "#4A2C8A",
+          "rgb": "74, 44, 138",
+          "usage": "Primary accent"
+        },
+        {
+          "name": "Iris",
+          "token": "b-iris",
+          "hex": "#7B5DB5",
+          "rgb": "123, 93, 181",
+          "usage": "Secondary accent, mid tones"
+        },
+        {
+          "name": "Lavender",
+          "token": "b-lavender",
+          "hex": "#A78BFA",
+          "rgb": "167, 139, 250",
+          "usage": "Highlight, glow, interactive states"
+        },
+        {
+          "name": "Azure",
+          "token": "b-azure",
+          "hex": "#60A5FA",
+          "rgb": "96, 165, 250",
+          "usage": "Blue accent, energy, flow traces"
+        },
+        {
+          "name": "Mist",
+          "token": "b-mist",
+          "hex": "#E8E4F4",
+          "rgb": "232, 228, 244",
+          "usage": "Primary text on dark backgrounds"
+        }
+      ],
+      "gradients": [
+        {
+          "name": "Flow Primary",
+          "description": "Continuous flowing organic gradient — used for B-side hero backgrounds",
+          "css": "linear-gradient(135deg, #080612 0%, #1E1040 40%, #4A2C8A 70%, #60A5FA 100%)"
+        },
+        {
+          "name": "Flow Ambient",
+          "description": "Radial ambient depth glow — used for B-side atmospheric backgrounds",
+          "css": "radial-gradient(ellipse at 30% 60%, rgba(74,44,138,0.4) 0%, transparent 60%), radial-gradient(ellipse at 70% 30%, rgba(96,165,250,0.2) 0%, transparent 50%)"
+        },
+        {
+          "name": "Iris Sweep",
+          "description": "Horizontal sweep for banners and dividers",
+          "css": "linear-gradient(90deg, transparent 0%, #4A2C8A 30%, #7B5DB5 60%, #60A5FA 80%, transparent 100%)"
+        }
+      ]
+    },
+    "restricted": {
+      "mandate": "Avoid oversaturated neon and aggressive cyberpunk aesthetics.",
+      "rationale": "These colors undermine the quiet confidence and human warmth the brand requires.",
+      "avoid": [
+        {"name": "Hot Pink", "hex": "#FF007F", "reason": "Overly aggressive, conflicts with brand warmth"},
+        {"name": "Neon Green", "hex": "#00FF41", "reason": "Cyberpunk register, not aligned with brand tone"},
+        {"name": "Electric Yellow", "hex": "#FFFF00", "reason": "Oversaturated, lacks sophistication"},
+        {"name": "Aggressive Cyan", "hex": "#00FFFF", "reason": "Too synthetic, reduces emotional warmth"}
+      ]
+    }
+  },
+  "typography": {
+    "primary": {
+      "family": "DM Sans",
+      "fallback": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "source": "https://fonts.google.com/specimen/DM+Sans",
+      "characteristics": [
+        "Rounded geometric terminals",
+        "Spacious lettering",
+        "Quiet confidence",
+        "Approachable authority"
+      ],
+      "weights": {
+        "light": 300,
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600
+      }
+    },
+    "mono": {
+      "family": "DM Mono",
+      "fallback": "'Courier New', Courier, monospace",
+      "source": "https://fonts.google.com/specimen/DM+Mono",
+      "usage": "Technical content, code blocks, data displays, system labels"
+    },
+    "scale": {
+      "display": {
+        "size": "clamp(72px, 12vw, 160px)",
+        "weight": 300,
+        "tracking": "0.08em",
+        "usage": "Hero lettermarks, campaign headlines"
+      },
+      "h1": {
+        "size": "clamp(40px, 6vw, 64px)",
+        "weight": 300,
+        "tracking": "0.04em",
+        "usage": "Section titles, page headlines"
+      },
+      "h2": {
+        "size": "clamp(28px, 4vw, 44px)",
+        "weight": 400,
+        "tracking": "0.02em",
+        "usage": "Subsection headings"
+      },
+      "h3": {
+        "size": "clamp(20px, 2.5vw, 28px)",
+        "weight": 400,
+        "tracking": "0.01em",
+        "usage": "Card headings, feature titles"
+      },
+      "body": {
+        "size": "16px",
+        "weight": 400,
+        "lineHeight": "1.7",
+        "usage": "Body copy, descriptions"
+      },
+      "small": {
+        "size": "14px",
+        "weight": 400,
+        "lineHeight": "1.6",
+        "usage": "Captions, metadata"
+      },
+      "label": {
+        "size": "11px",
+        "weight": 500,
+        "tracking": "0.1em",
+        "transform": "uppercase",
+        "usage": "Navigation, tags, system labels"
+      }
+    },
+    "principles": [
+      "Spacious letter-spacing reinforces the open, breathable quality of the brand",
+      "Light weights (300) communicate approachability without losing authority",
+      "All-caps used sparingly — navigation, structural labels, system metadata only",
+      "Avoid condensed or ultra-bold weights — they conflict with quiet confidence",
+      "Typography should invite the reader in, not place distance between them and the content"
+    ]
+  },
+  "logos": {
+    "primary": {
+      "mark": "FNB",
+      "wordmark": "FISH N BITS",
+      "tagline": "Navigators of Invisible Worlds",
+      "characterAttributes": [
+        "Rounded geometric typography",
+        "Spacious lettering",
+        "Invisible systems",
+        "Quiet confidence"
+      ]
+    },
+    "variations": [
+      {
+        "id": "a-side-dark",
+        "name": "A-Side on Dark",
+        "description": "Primary logo for dark backgrounds. A-side structure and signal. White mark with Blush accent on wordmark.",
+        "file": "logos/fnb-logo-a-side.png",
+        "side": "a",
+        "backgroundType": "dark",
+        "primaryColor": "#FFFFFF",
+        "accentColor": "#D946EF"
+      },
+      {
+        "id": "b-side-flow",
+        "name": "B-Side Flow",
+        "description": "Experiential logo with flowing wave environment. B-side movement and wonder. For events, social, and immersive contexts.",
+        "file": "logos/fnb-logo-b-side.png",
+        "side": "b",
+        "backgroundType": "dark",
+        "primaryColor": "#FFFFFF",
+        "environmentColors": ["#A78BFA", "#7B5DB5", "#60A5FA"]
+      }
+    ],
+    "usage": {
+      "clearSpace": "Minimum clear space equal to the height of the 'F' letterform on all sides",
+      "minimumSize": {
+        "digital": "48px height",
+        "print": "12mm height"
+      },
+      "do": [
+        "Use on clean, uncluttered backgrounds",
+        "Maintain proportions — never distort or skew",
+        "Use approved color combinations only",
+        "Ensure sufficient contrast for legibility",
+        "A-side logo for corporate and business contexts",
+        "B-side logo for experiential and creative contexts"
+      ],
+      "dont": [
+        "Rotate or flip the logo",
+        "Apply drop shadows or unsanctioned effects to the wordmark",
+        "Place on busy photographic backgrounds without sufficient contrast overlay",
+        "Stretch, condense, or alter letterforms",
+        "Use restricted color palette (oversaturated neon)",
+        "Mix A-side and B-side contexts in the same application"
+      ]
+    }
+  },
+  "motion": {
+    "principles": [
+      "Motion should feel intentional, not decorative",
+      "A-side motion is stable and purposeful — transitions communicate structure and control",
+      "B-side motion is drifting and environmental — movement creates atmosphere and wonder",
+      "Neither side should feel chaotic — wonder without chaos is the B-side mandate"
+    ],
+    "a-side": {
+      "state": "Stable",
+      "description": "Subtle movement. Quiet intelligence. Always in control. Always in motion.",
+      "easing": "ease-out",
+      "durationRange": "200ms–400ms",
+      "character": "Clean, directional, purposeful"
+    },
+    "b-side": {
+      "state": "Drifting, environmental",
+      "description": "Movement that breathes. Traces that connect invisible worlds. Become alive.",
+      "easing": "ease-in-out",
+      "durationRange": "800ms–4000ms",
+      "character": "Flowing, organic, continuous, ambient"
+    },
+    "cssTokens": {
+      "easeA": "cubic-bezier(0.25, 0, 0, 1)",
+      "easeB": "cubic-bezier(0.45, 0, 0.55, 1)",
+      "durationFast": "200ms",
+      "durationMed": "400ms",
+      "durationSlow": "1200ms",
+      "durationAmbient": "3000ms"
+    }
+  },
+  "diagnosticMatrix": {
+    "description": "Use this matrix to determine which brand expression to apply for any given context.",
+    "dimensions": [
+      {
+        "name": "Metaphor",
+        "a-side": "The stable foundation",
+        "b-side": "The living layer"
+      },
+      {
+        "name": "Represents",
+        "a-side": "Systems, infrastructure, trust",
+        "b-side": "Story, participation, wonder"
+      },
+      {
+        "name": "Tone",
+        "a-side": "Quiet confidence, precision",
+        "b-side": "Alive, responsive, expressive"
+      },
+      {
+        "name": "Color Palette",
+        "a-side": "Soft whites, charcoal, neutral greens",
+        "b-side": "Indigo, violet, subtle luminous gradients"
+      },
+      {
+        "name": "Motion State",
+        "a-side": "Stable",
+        "b-side": "Drifting, environmental"
+      },
+      {
+        "name": "Primary Use",
+        "a-side": "Business & Corporate",
+        "b-side": "Immersive & Experiential"
+      }
+    ]
+  },
+  "voice": {
+    "principles": [
+      "Precise and purposeful — never verbose",
+      "Warm but not casual",
+      "Future-facing without sacrificing accessibility",
+      "Invites the reader in — does not place distance"
+    ],
+    "a-side": {
+      "register": "Structured, professional, confident",
+      "examples": [
+        "Systems that move with you.",
+        "Invisible infrastructure. Visible impact.",
+        "Built for the worlds between.",
+        "The connection beneath the surface."
+      ]
+    },
+    "b-side": {
+      "register": "Evocative, alive, curious",
+      "examples": [
+        "New worlds are waiting.",
+        "Where systems meet story.",
+        "Current carries. Flow arrives.",
+        "The world you imagined is already here."
+      ]
+    },
+    "avoid": [
+      "Revolutionary, disruptive, game-changing (hype language)",
+      "Overly technical jargon without human context",
+      "Aggressive or combative positioning",
+      "Whimsy that sacrifices clarity"
+    ]
+  },
+  "skills": {
+    "description": "AI agent skills for working with the FNB brand system",
+    "baseUrl": "https://raw.githubusercontent.com/FishNBits/branding/main/skills/",
+    "available": [
+      {
+        "id": "brand-voice",
+        "name": "Brand Voice",
+        "description": "Write and evaluate content in the FNB voice. Covers tone, word choice, headline patterns, and copy review.",
+        "file": "skills/brand-voice.md",
+        "rawUrl": "https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-voice.md"
+      },
+      {
+        "id": "brand-design",
+        "name": "Brand Design",
+        "description": "Make design decisions aligned with the FNB system. Covers color selection, typography, A/B side determination, and layout principles.",
+        "file": "skills/brand-design.md",
+        "rawUrl": "https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-design.md"
+      },
+      {
+        "id": "brand-check",
+        "name": "Brand Check",
+        "description": "Audit content, copy, or designs against FNB brand standards. Produces scored assessments with specific recommendations.",
+        "file": "skills/brand-check.md",
+        "rawUrl": "https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-check.md"
+      }
+    ]
+  }
+}

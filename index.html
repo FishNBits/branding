@@ -1,0 +1,1913 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="b">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FNB Brand Kit — Fish N Bits</title>
+  <meta name="description" content="The official Fish N Bits brand kit. One identity, two expressions — A-Side (Current) and B-Side (Flow).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+      --font-mono: 'DM Mono', 'Courier New', monospace;
+      --radius: 4px;
+      --radius-lg: 12px;
+      --transition: 600ms cubic-bezier(0.25, 0, 0, 1);
+      --transition-fast: 200ms cubic-bezier(0.25, 0, 0, 1);
+    }
+
+    /* ── MODE: B-SIDE (default) ── */
+    html[data-mode="b"] {
+      --bg: #080612;
+      --bg-alt: #0D0A1C;
+      --surface: #100D20;
+      --surface-2: #17132A;
+      --border: #1E1540;
+      --text: #E8E4F4;
+      --text-muted: #9B86C8;
+      --text-faint: #4A3D70;
+      --accent: #7B5DB5;
+      --accent-vivid: #A78BFA;
+      --accent-blue: #60A5FA;
+      --mark-color: #E8E4F4;
+      --wordmark-color: #A78BFA;
+      --glow: rgba(167,139,250,0.15);
+      --glow-strong: rgba(167,139,250,0.3);
+      --hero-overlay: rgba(8,6,18,0.5);
+    }
+
+    /* ── MODE: A-SIDE ── */
+    html[data-mode="a"] {
+      --bg: #F3F2EE;
+      --bg-alt: #ECEAE5;
+      --surface: #E8E6E1;
+      --surface-2: #DDD9D2;
+      --border: #D4D1CB;
+      --text: #1A1918;
+      --text-muted: #4A4845;
+      --text-faint: #9A9590;
+      --accent: #8BA08B;
+      --accent-vivid: #D946EF;
+      --accent-blue: #6366f1;
+      --mark-color: #1A1918;
+      --wordmark-color: #D946EF;
+      --glow: rgba(139,160,139,0.1);
+      --glow-strong: rgba(139,160,139,0.2);
+      --hero-overlay: rgba(243,242,238,0.6);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      transition: background var(--transition), color var(--transition);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* ─── SCROLLBAR ─── */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 32px;
+      height: 60px;
+      background: rgba(8,6,18,0.8);
+      backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      transition: background var(--transition);
+    }
+    html[data-mode="a"] nav {
+      background: rgba(243,242,238,0.85);
+      border-bottom-color: rgba(0,0,0,0.08);
+    }
+
+    .nav-logo {
+      font-family: var(--font-sans);
+      font-weight: 300;
+      font-size: 22px;
+      letter-spacing: 0.15em;
+      color: var(--text);
+      text-decoration: none;
+      transition: color var(--transition);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .side-toggle {
+      display: flex;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: 3px;
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .side-toggle button {
+      font-family: var(--font-sans);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      border-radius: 100px;
+      cursor: pointer;
+      transition: all 250ms ease;
+    }
+
+    .side-toggle button.active {
+      background: var(--accent-vivid);
+      color: #fff;
+    }
+    html[data-mode="a"] .side-toggle button.active { color: #fff; }
+
+    .nav-btn {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 7px 16px;
+      border-radius: 100px;
+      cursor: pointer;
+      transition: all 200ms ease;
+      text-decoration: none;
+    }
+
+    .nav-btn-outline {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+    .nav-btn-outline:hover {
+      border-color: var(--accent-vivid);
+      color: var(--accent-vivid);
+    }
+
+    .nav-btn-fill {
+      background: var(--accent-vivid);
+      border: 1px solid transparent;
+      color: #fff;
+    }
+    .nav-btn-fill:hover { opacity: 0.85; transform: translateY(-1px); }
+
+    /* ─── HERO ─── */
+    #hero {
+      position: relative;
+      height: 100vh;
+      min-height: 600px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    #hero-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: var(--hero-overlay);
+      transition: background var(--transition);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 0 24px;
+    }
+
+    .hero-mark {
+      font-weight: 300;
+      font-size: clamp(80px, 14vw, 180px);
+      letter-spacing: 0.12em;
+      color: var(--mark-color);
+      line-height: 1;
+      transition: color var(--transition);
+      margin-bottom: 16px;
+    }
+
+    .hero-wordmark {
+      font-size: clamp(10px, 1.4vw, 16px);
+      font-weight: 400;
+      letter-spacing: 0.55em;
+      text-transform: uppercase;
+      color: var(--wordmark-color);
+      transition: color var(--transition);
+      margin-bottom: 40px;
+    }
+
+    .hero-tagline {
+      font-size: clamp(13px, 1.5vw, 16px);
+      font-weight: 300;
+      font-style: italic;
+      letter-spacing: 0.02em;
+      color: var(--text-muted);
+      transition: color var(--transition);
+    }
+
+    .hero-badges {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 48px;
+    }
+
+    .badge {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 100px;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      background: rgba(255,255,255,0.03);
+      transition: all var(--transition);
+    }
+    .badge.active {
+      border-color: var(--accent-vivid);
+      color: var(--accent-vivid);
+      background: var(--glow);
+    }
+
+    .scroll-cue {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      z-index: 2;
+      animation: float 2.5s ease-in-out infinite;
+    }
+    .scroll-cue span {
+      font-size: 9px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+    }
+    .scroll-cue svg { opacity: 0.3; }
+    @keyframes float {
+      0%,100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(6px); }
+    }
+
+    /* ─── SECTION BASE ─── */
+    section {
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    .section-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent-vivid);
+      margin-bottom: 16px;
+      transition: color var(--transition);
+    }
+
+    .section-title {
+      font-size: clamp(32px, 5vw, 56px);
+      font-weight: 300;
+      letter-spacing: 0.03em;
+      line-height: 1.15;
+      color: var(--text);
+      margin-bottom: 20px;
+      transition: color var(--transition);
+    }
+
+    .section-sub {
+      font-size: 17px;
+      font-weight: 300;
+      line-height: 1.7;
+      color: var(--text-muted);
+      max-width: 560px;
+      transition: color var(--transition);
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--border);
+      transition: background var(--transition);
+      margin: 0;
+    }
+
+    /* ─── REVEAL ANIMATION ─── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 600ms ease, transform 600ms ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ─── IDENTITY SPLIT ─── */
+    #identity {
+      background: var(--bg);
+      transition: background var(--transition);
+    }
+
+    .identity-intro {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 72px;
+    }
+
+    .identity-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      background: var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: background var(--transition);
+    }
+
+    .identity-card {
+      padding: 56px 48px;
+      transition: background var(--transition);
+    }
+
+    .identity-card.a {
+      background: #F3F2EE;
+      color: #1A1918;
+    }
+    .identity-card.b {
+      background: #080612;
+      color: #E8E4F4;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .identity-card .card-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .identity-card.a .card-label { color: #8BA08B; }
+    .identity-card.b .card-label { color: #A78BFA; }
+
+    .identity-card .card-name {
+      font-size: clamp(28px, 4vw, 48px);
+      font-weight: 300;
+      letter-spacing: 0.05em;
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+    .identity-card.a .card-name { color: #1A1918; }
+    .identity-card.b .card-name { color: #E8E4F4; }
+
+    .identity-card .card-subtitle {
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+      margin-bottom: 32px;
+    }
+    .identity-card.a .card-subtitle { color: #4A4845; }
+    .identity-card.b .card-subtitle { color: #9B86C8; }
+
+    .identity-card .card-rule {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      margin-bottom: 24px;
+    }
+    .identity-card.a .card-rule { color: #1A1918; border-left: 2px solid #8BA08B; padding-left: 12px; }
+    .identity-card.b .card-rule { color: #E8E4F4; border-left: 2px solid #A78BFA; padding-left: 12px; }
+
+    .identity-attrs {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 32px;
+    }
+    .identity-attr {
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .identity-card.a .identity-attr { color: #4A4845; }
+    .identity-card.b .identity-attr { color: #9B86C8; }
+
+    .identity-attr::before {
+      content: '';
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .identity-card.a .identity-attr::before { background: #8BA08B; }
+    .identity-card.b .identity-attr::before { background: #A78BFA; }
+
+    .identity-apps {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .identity-app-tag {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+    .identity-card.a .identity-app-tag { background: #ECEAE5; color: #4A4845; }
+    .identity-card.b .identity-app-tag { background: #17132A; color: #9B86C8; }
+
+    /* b-side card glow effect */
+    .identity-card.b::before {
+      content: '';
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(74,44,138,0.5) 0%, transparent 70%);
+      top: -80px;
+      right: -80px;
+      pointer-events: none;
+    }
+    .identity-card.b::after {
+      content: '';
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(96,165,250,0.2) 0%, transparent 70%);
+      bottom: -40px;
+      left: 40px;
+      pointer-events: none;
+    }
+
+    /* ─── COLORS ─── */
+    #colors { background: var(--bg-alt); transition: background var(--transition); }
+
+    .palette-section { margin-bottom: 64px; }
+    .palette-label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+      margin-bottom: 20px;
+    }
+
+    .swatches {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 12px;
+    }
+
+    .swatch {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 200ms ease, box-shadow 200ms ease;
+      border: 1px solid var(--border);
+    }
+    .swatch:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.2); }
+
+    .swatch-color {
+      height: 80px;
+      width: 100%;
+    }
+
+    .swatch-info {
+      padding: 12px;
+      background: var(--surface);
+      transition: background var(--transition);
+    }
+    .swatch-name {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 2px;
+      transition: color var(--transition);
+    }
+    .swatch-hex {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-faint);
+      transition: color var(--transition);
+    }
+    .swatch-usage {
+      font-size: 10px;
+      color: var(--text-faint);
+      margin-top: 4px;
+      line-height: 1.4;
+      transition: color var(--transition);
+    }
+
+    .gradient-display {
+      height: 80px;
+      border-radius: var(--radius-lg);
+      margin-bottom: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .restricted-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      margin-top: 32px;
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .restricted-swatches { display: flex; gap: 8px; flex-shrink: 0; }
+    .restricted-chip {
+      width: 32px; height: 32px; border-radius: 6px;
+      position: relative;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .restricted-chip::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, transparent 45%, rgba(255,60,60,0.9) 45%, rgba(255,60,60,0.9) 55%, transparent 55%);
+    }
+    .restricted-text { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+    .restricted-text strong { color: var(--text); font-weight: 500; }
+
+    /* ─── TYPOGRAPHY ─── */
+    #typography { background: var(--bg); transition: background var(--transition); }
+
+    .type-specimens {
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+      margin-top: 56px;
+    }
+
+    .type-row {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 32px;
+      align-items: start;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--border);
+      transition: border-color var(--transition);
+    }
+    .type-row:last-child { border-bottom: none; }
+
+    .type-meta { padding-top: 6px; }
+    .type-role {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-vivid);
+      margin-bottom: 8px;
+    }
+    .type-spec {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-faint);
+      line-height: 1.8;
+    }
+
+    .type-specimen-display {
+      font-weight: 300;
+      letter-spacing: 0.05em;
+      color: var(--text);
+      line-height: 1.1;
+      font-size: clamp(56px, 9vw, 120px);
+    }
+    .type-specimen-h1 {
+      font-weight: 300;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      line-height: 1.2;
+      font-size: clamp(36px, 5vw, 60px);
+    }
+    .type-specimen-h2 {
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      color: var(--text);
+      line-height: 1.3;
+      font-size: clamp(24px, 3.5vw, 42px);
+    }
+    .type-specimen-body {
+      font-weight: 400;
+      color: var(--text-muted);
+      line-height: 1.75;
+      font-size: 17px;
+      max-width: 580px;
+    }
+    .type-specimen-label {
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+      font-size: 11px;
+    }
+    .type-specimen-mono {
+      font-family: var(--font-mono);
+      font-weight: 400;
+      color: var(--accent-vivid);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    /* ─── LOGOS ─── */
+    #logos { background: var(--bg-alt); transition: background var(--transition); }
+
+    .logo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 56px;
+    }
+
+    .logo-card {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      transition: border-color var(--transition), transform 200ms ease;
+    }
+    .logo-card:hover { transform: translateY(-4px); }
+
+    .logo-display {
+      height: 240px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+    .logo-display img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .logo-card-info {
+      padding: 24px;
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      transition: background var(--transition);
+    }
+
+    .logo-card-text { flex: 1; }
+    .logo-card-name {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .logo-card-desc { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+
+    .download-btn {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      border-radius: 100px;
+      background: var(--accent-vivid);
+      color: #fff;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: opacity 200ms ease, transform 200ms ease;
+      flex-shrink: 0;
+    }
+    .download-btn:hover { opacity: 0.85; transform: translateY(-1px); }
+
+    .logo-rules {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .logo-rule-card {
+      padding: 28px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .logo-rule-title {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .rule-do .logo-rule-title { color: #4ade80; }
+    .rule-dont .logo-rule-title { color: #f87171; }
+
+    .logo-rule-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .logo-rule-list li {
+      font-size: 13px;
+      color: var(--text-muted);
+      padding-left: 18px;
+      position: relative;
+      line-height: 1.5;
+    }
+    .rule-do .logo-rule-list li::before { content: '✓'; position: absolute; left: 0; color: #4ade80; font-size: 11px; }
+    .rule-dont .logo-rule-list li::before { content: '✕'; position: absolute; left: 0; color: #f87171; font-size: 11px; }
+
+    /* ─── MATRIX ─── */
+    #matrix { background: var(--bg); transition: background var(--transition); }
+
+    .matrix-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 56px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .matrix-table th,
+    .matrix-table td {
+      padding: 20px 28px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+      transition: border-color var(--transition), background var(--transition);
+    }
+
+    .matrix-table thead th {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+      background: var(--surface);
+      padding: 16px 28px;
+    }
+    .matrix-table thead th:first-child { width: 20%; }
+    .matrix-table thead th:nth-child(2) { color: #8BA08B; }
+    .matrix-table thead th:nth-child(3) { color: #A78BFA; }
+
+    .matrix-table tbody tr:last-child td { border-bottom: none; }
+    .matrix-table tbody tr:hover td { background: var(--surface); }
+
+    .matrix-dim {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+    }
+
+    .matrix-a { color: #4A4845; }
+    .matrix-b { color: #9B86C8; }
+    html[data-mode="a"] .matrix-a { color: #1A1918; }
+    html[data-mode="b"] .matrix-b { color: #E8E4F4; }
+
+    /* ─── SKILLS ─── */
+    #skills { background: var(--bg-alt); transition: background var(--transition); }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 56px;
+    }
+
+    .skill-card {
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 32px;
+      transition: all 250ms ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .skill-card:hover {
+      border-color: var(--accent-vivid);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 48px var(--glow-strong);
+    }
+
+    html[data-mode="b"] .skill-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #4A2C8A, #A78BFA, #60A5FA);
+      opacity: 0;
+      transition: opacity 250ms ease;
+    }
+    html[data-mode="b"] .skill-card:hover::before { opacity: 1; }
+
+    .skill-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--glow);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      transition: background var(--transition), border-color var(--transition);
+      font-size: 20px;
+    }
+
+    .skill-name {
+      font-size: 18px;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      color: var(--text);
+      margin-bottom: 8px;
+      transition: color var(--transition);
+    }
+
+    .skill-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      margin-bottom: 24px;
+      transition: color var(--transition);
+    }
+
+    .skill-prompt-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+      margin-bottom: 8px;
+    }
+
+    .skill-prompt-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 16px;
+      word-break: break-all;
+      transition: background var(--transition), border-color var(--transition), color var(--transition);
+    }
+
+    .skill-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .copy-btn {
+      flex: 1;
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 9px 16px;
+      border-radius: 100px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 200ms ease;
+    }
+    .copy-btn:hover {
+      border-color: var(--accent-vivid);
+      color: var(--accent-vivid);
+    }
+    .copy-btn.copied {
+      background: var(--accent-vivid);
+      border-color: var(--accent-vivid);
+      color: #fff;
+    }
+
+    .gh-btn {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 9px 16px;
+      border-radius: 100px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: all 200ms ease;
+    }
+    .gh-btn:hover { border-color: var(--border); background: var(--surface-2); color: var(--text); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      padding: 48px 0;
+      border-top: 1px solid var(--border);
+      transition: border-color var(--transition);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-mark {
+      font-size: 20px;
+      font-weight: 300;
+      letter-spacing: 0.15em;
+      color: var(--text);
+    }
+
+    .footer-meta {
+      font-size: 12px;
+      color: var(--text-faint);
+      line-height: 1.6;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-link {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+      text-decoration: none;
+      transition: color 200ms ease;
+    }
+    .footer-link:hover { color: var(--accent-vivid); }
+
+    /* ─── JSON MODAL ─── */
+    #json-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      display: flex;
+      align-items: stretch;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 400ms ease;
+    }
+    #json-modal.open {
+      pointer-events: all;
+      opacity: 1;
+    }
+
+    .modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(8px);
+    }
+
+    .modal-panel {
+      position: relative;
+      margin-left: auto;
+      width: min(680px, 95vw);
+      height: 100%;
+      background: #0D0A1C;
+      border-left: 1px solid #1E1540;
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 500ms cubic-bezier(0.25, 0, 0, 1);
+    }
+    #json-modal.open .modal-panel {
+      transform: translateX(0);
+    }
+
+    .modal-header {
+      padding: 24px 32px;
+      border-bottom: 1px solid #1E1540;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-shrink: 0;
+    }
+
+    .modal-title {
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #A78BFA;
+    }
+
+    .modal-actions { display: flex; gap: 10px; align-items: center; }
+
+    .modal-close {
+      width: 32px; height: 32px;
+      border-radius: 50%;
+      border: 1px solid #1E1540;
+      background: transparent;
+      color: #9B86C8;
+      cursor: pointer;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 200ms ease;
+    }
+    .modal-close:hover { border-color: #A78BFA; color: #A78BFA; }
+
+    .modal-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 32px;
+    }
+    .modal-body::-webkit-scrollbar { width: 3px; }
+    .modal-body::-webkit-scrollbar-track { background: #0D0A1C; }
+    .modal-body::-webkit-scrollbar-thumb { background: #1E1540; }
+
+    .json-code {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.7;
+      color: #E8E4F4;
+      white-space: pre;
+    }
+
+    .json-key { color: #A78BFA; }
+    .json-string { color: #86efac; }
+    .json-number { color: #60A5FA; }
+    .json-bool { color: #fb923c; }
+    .json-null { color: #f87171; }
+
+    /* ─── TOAST ─── */
+    #toast {
+      position: fixed;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: var(--accent-vivid);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 10px 24px;
+      border-radius: 100px;
+      z-index: 300;
+      transition: transform 300ms cubic-bezier(0.25, 0, 0, 1), opacity 300ms ease;
+      opacity: 0;
+      pointer-events: none;
+    }
+    #toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 768px) {
+      nav { padding: 0 20px; }
+      .nav-btn { display: none; }
+      .container { padding: 0 20px; }
+      section { padding: 72px 0; }
+      .identity-grid { grid-template-columns: 1fr; }
+      .identity-card { padding: 40px 28px; }
+      .logo-grid { grid-template-columns: 1fr; }
+      .logo-rules { grid-template-columns: 1fr; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .type-row { grid-template-columns: 1fr; gap: 16px; }
+      .footer-inner { flex-direction: column; gap: 16px; text-align: center; }
+      .swatches { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+      .matrix-table th:first-child, .matrix-table td:first-child { display: none; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-badges { flex-direction: column; align-items: center; }
+      .skills-grid { gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ─── CANVAS ─── -->
+<canvas id="hero-canvas"></canvas>
+
+<!-- ─── NAV ─── -->
+<nav>
+  <a href="#hero" class="nav-logo">FNB</a>
+  <div class="nav-right">
+    <div class="side-toggle">
+      <button id="toggle-a" onclick="setMode('a')">A-Side</button>
+      <button id="toggle-b" class="active" onclick="setMode('b')">B-Side</button>
+    </div>
+    <button class="nav-btn nav-btn-outline" onclick="openModal()">Brand JSON</button>
+    <a href="https://github.com/FishNBits/branding/releases/latest" class="nav-btn nav-btn-fill" target="_blank">↓ Download Kit</a>
+  </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content reveal">
+    <div class="hero-mark">FNB</div>
+    <div class="hero-wordmark">Fish &nbsp; N &nbsp; Bits</div>
+    <div class="hero-tagline">Navigators of Invisible Worlds</div>
+    <div class="hero-badges">
+      <div class="badge" id="badge-a">A-Side: Current</div>
+      <div class="badge active" id="badge-b">B-Side: Flow</div>
+    </div>
+  </div>
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+      <path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── IDENTITY ─── -->
+<section id="identity">
+  <div class="container">
+    <div class="identity-intro reveal">
+      <div class="section-label">The Identity System</div>
+      <h2 class="section-title">One Identity,<br>Two Expressions</h2>
+      <p class="section-sub">FNB lives at the intersection of stories and infrastructure — the stable foundation that creates trust, and the living layer that creates emotional connection.</p>
+    </div>
+
+    <div class="identity-grid reveal">
+      <div class="identity-card a">
+        <div class="card-label">A-Side</div>
+        <div class="card-name">CURRENT</div>
+        <div class="card-subtitle">Structure / Signal</div>
+        <div class="card-rule">A-side builds trust.</div>
+        <div class="identity-attrs">
+          <div class="identity-attr">Systems, business, partnerships</div>
+          <div class="identity-attr">Clean, precise, human confidence</div>
+          <div class="identity-attr">Capable without being cold</div>
+          <div class="identity-attr">The stable foundation</div>
+        </div>
+        <div class="identity-apps">
+          <span class="identity-app-tag">Website</span>
+          <span class="identity-app-tag">Investor Decks</span>
+          <span class="identity-app-tag">Proposals</span>
+          <span class="identity-app-tag">Business Cards</span>
+          <span class="identity-app-tag">Signage</span>
+        </div>
+      </div>
+
+      <div class="identity-card b">
+        <div class="card-label">B-Side</div>
+        <div class="card-name">FLOW</div>
+        <div class="card-subtitle">Movement / Experience</div>
+        <div class="card-rule">B-side builds wonder.</div>
+        <div class="identity-attrs">
+          <div class="identity-attr">Story, participation, audiences</div>
+          <div class="identity-attr">Alive, responsive, discoverable</div>
+          <div class="identity-attr">Wonder without chaos</div>
+          <div class="identity-attr">The living layer</div>
+        </div>
+        <div class="identity-apps">
+          <span class="identity-app-tag">Events</span>
+          <span class="identity-app-tag">Social</span>
+          <span class="identity-app-tag">Motion</span>
+          <span class="identity-app-tag">Immersive</span>
+          <span class="identity-app-tag">Installations</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── COLORS ─── -->
+<section id="colors">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Color System</div>
+      <h2 class="section-title">System Palettes</h2>
+      <p class="section-sub">A-Side utilizes neutral, structural tones. B-Side deploys subtle, luminous gradients. Click any swatch to copy its hex code.</p>
+    </div>
+
+    <div class="palette-section reveal" style="margin-top: 56px;">
+      <div class="palette-label">A-Side — Structural Tones</div>
+      <div class="swatches">
+        <div class="swatch" onclick="copyColor('#F3F2EE', this)">
+          <div class="swatch-color" style="background:#F3F2EE; border-bottom: 1px solid #E0DED9;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Cream</div>
+            <div class="swatch-hex">#F3F2EE</div>
+            <div class="swatch-usage">Primary background</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#ECEAE5', this)">
+          <div class="swatch-color" style="background:#ECEAE5;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Fog</div>
+            <div class="swatch-hex">#ECEAE5</div>
+            <div class="swatch-usage">Surface, secondary bg</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#D4D1CB', this)">
+          <div class="swatch-color" style="background:#D4D1CB;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Stone</div>
+            <div class="swatch-hex">#D4D1CB</div>
+            <div class="swatch-usage">Borders, dividers</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#4A4845', this)">
+          <div class="swatch-color" style="background:#4A4845;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Slate</div>
+            <div class="swatch-hex">#4A4845</div>
+            <div class="swatch-usage">Secondary text</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#1A1918', this)">
+          <div class="swatch-color" style="background:#1A1918;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Charcoal</div>
+            <div class="swatch-hex">#1A1918</div>
+            <div class="swatch-usage">Primary text, logo</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#8BA08B', this)">
+          <div class="swatch-color" style="background:#8BA08B;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Sage</div>
+            <div class="swatch-hex">#8BA08B</div>
+            <div class="swatch-usage">Neutral accent</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#D946EF', this)">
+          <div class="swatch-color" style="background:#D946EF;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Blush</div>
+            <div class="swatch-hex">#D946EF</div>
+            <div class="swatch-usage">Logo wordmark accent</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="palette-section reveal">
+      <div class="palette-label">B-Side — Luminous Gradients</div>
+      <div class="swatches">
+        <div class="swatch" onclick="copyColor('#080612', this)">
+          <div class="swatch-color" style="background:#080612; border: 1px solid #1E1540;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Void</div>
+            <div class="swatch-hex">#080612</div>
+            <div class="swatch-usage">Primary background</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#0D0A1C', this)">
+          <div class="swatch-color" style="background:#0D0A1C;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Deep</div>
+            <div class="swatch-hex">#0D0A1C</div>
+            <div class="swatch-usage">Surface</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#1E1040', this)">
+          <div class="swatch-color" style="background:#1E1040;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Indigo</div>
+            <div class="swatch-hex">#1E1040</div>
+            <div class="swatch-usage">Mid tone</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#4A2C8A', this)">
+          <div class="swatch-color" style="background:#4A2C8A;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Violet</div>
+            <div class="swatch-hex">#4A2C8A</div>
+            <div class="swatch-usage">Primary accent</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#7B5DB5', this)">
+          <div class="swatch-color" style="background:#7B5DB5;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Iris</div>
+            <div class="swatch-hex">#7B5DB5</div>
+            <div class="swatch-usage">Secondary accent</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#A78BFA', this)">
+          <div class="swatch-color" style="background:#A78BFA;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Lavender</div>
+            <div class="swatch-hex">#A78BFA</div>
+            <div class="swatch-usage">Highlight, glow</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#60A5FA', this)">
+          <div class="swatch-color" style="background:#60A5FA;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Azure</div>
+            <div class="swatch-hex">#60A5FA</div>
+            <div class="swatch-usage">Blue accent, flow</div>
+          </div>
+        </div>
+        <div class="swatch" onclick="copyColor('#E8E4F4', this)">
+          <div class="swatch-color" style="background:#E8E4F4;"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Mist</div>
+            <div class="swatch-hex">#E8E4F4</div>
+            <div class="swatch-usage">Text on dark</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: 24px;">
+        <div class="palette-label" style="margin-bottom: 12px;">B-Side Gradients</div>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <div>
+            <div class="gradient-display" style="background: linear-gradient(135deg, #080612 0%, #1E1040 40%, #4A2C8A 70%, #60A5FA 100%);"></div>
+            <div class="swatch-hex">Flow Primary — linear-gradient(135deg, #080612, #1E1040, #4A2C8A, #60A5FA)</div>
+          </div>
+          <div>
+            <div class="gradient-display" style="background: radial-gradient(ellipse at 30% 60%, rgba(74,44,138,0.6) 0%, transparent 60%), radial-gradient(ellipse at 70% 30%, rgba(96,165,250,0.3) 0%, transparent 50%), #080612;"></div>
+            <div class="swatch-hex">Flow Ambient — radial depth glow overlay</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="restricted-note reveal">
+      <div class="restricted-swatches">
+        <div class="restricted-chip" style="background:#FF007F;" title="Hot Pink — restricted"></div>
+        <div class="restricted-chip" style="background:#00FF41;" title="Neon Green — restricted"></div>
+        <div class="restricted-chip" style="background:#FFFF00;" title="Electric Yellow — restricted"></div>
+        <div class="restricted-chip" style="background:#00FFFF;" title="Aggressive Cyan — restricted"></div>
+      </div>
+      <div class="restricted-text">
+        <strong>Restricted</strong> — Avoid oversaturated neon and aggressive cyberpunk aesthetics. These colors undermine the quiet confidence and human warmth the brand requires.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── TYPOGRAPHY ─── -->
+<section id="typography">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Typography</div>
+      <h2 class="section-title">Type System</h2>
+      <p class="section-sub">DM Sans — rounded geometric, spacious lettering, quiet confidence. Light weights lead. All-caps used sparingly.</p>
+    </div>
+
+    <div class="type-specimens">
+      <div class="type-row reveal">
+        <div class="type-meta">
+          <div class="type-role">Display</div>
+          <div class="type-spec">DM Sans 300<br>clamp(72–160px)<br>tracking 0.08em</div>
+        </div>
+        <div class="type-specimen-display">FNB</div>
+      </div>
+
+      <div class="type-row reveal">
+        <div class="type-meta">
+          <div class="type-role">Heading 1</div>
+          <div class="type-spec">DM Sans 300<br>clamp(40–64px)<br>tracking 0.04em</div>
+        </div>
+        <div class="type-specimen-h1">Navigators of<br>Invisible Worlds</div>
+      </div>
+
+      <div class="type-row reveal">
+        <div class="type-meta">
+          <div class="type-role">Heading 2</div>
+          <div class="type-spec">DM Sans 400<br>clamp(28–44px)<br>tracking 0.02em</div>
+        </div>
+        <div class="type-specimen-h2">One Identity,<br>Two Expressions</div>
+      </div>
+
+      <div class="type-row reveal">
+        <div class="type-meta">
+          <div class="type-role">Body</div>
+          <div class="type-spec">DM Sans 400<br>16px<br>line-height 1.75</div>
+        </div>
+        <div class="type-specimen-body">FNB lives at the intersection of stories and infrastructure, bridging the physical and digital by combining movement with meaning. The stable foundation that creates trust, and the living layer that creates emotional connection.</div>
+      </div>
+
+      <div class="type-row reveal">
+        <div class="type-meta">
+          <div class="type-role">Label</div>
+          <div class="type-spec">DM Sans 500<br>11px uppercase<br>tracking 0.12em</div>
+        </div>
+        <div class="type-specimen-label">A-Side: Current &nbsp;·&nbsp; Structure / Signal &nbsp;·&nbsp; Version 1.0</div>
+      </div>
+
+      <div class="type-row reveal">
+        <div class="type-meta">
+          <div class="type-role">Mono</div>
+          <div class="type-spec">DM Mono 400<br>14px<br>Technical content</div>
+        </div>
+        <div class="type-specimen-mono">brand-kit.json v1.0<br>color.b-lavender = #A78BFA<br>motion.state = "drifting"</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── LOGOS ─── -->
+<section id="logos">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Logo System</div>
+      <h2 class="section-title">Logo Usage</h2>
+      <p class="section-sub">Two logo expressions — A-Side for structure and trust, B-Side for movement and wonder. Never distort, rotate, or recreate the mark.</p>
+    </div>
+
+    <div class="logo-grid">
+      <div class="logo-card reveal">
+        <div class="logo-display" style="background:#0A0A0A;">
+          <img src="logos/fnb-logo-a-side.png" alt="FNB A-Side Logo — Current">
+        </div>
+        <div class="logo-card-info">
+          <div class="logo-card-text">
+            <div class="logo-card-name">A-Side: Current</div>
+            <div class="logo-card-desc">Dark background · White mark · Blush wordmark<br>Website, investor decks, proposals, business</div>
+          </div>
+          <a href="logos/fnb-logo-a-side.png" download="fnb-logo-a-side.png" class="download-btn">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1v7M3 5.5l3 3 3-3M1 10h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            PNG
+          </a>
+        </div>
+      </div>
+
+      <div class="logo-card reveal">
+        <div class="logo-display">
+          <img src="logos/fnb-logo-b-side.png" alt="FNB B-Side Logo — Flow">
+        </div>
+        <div class="logo-card-info">
+          <div class="logo-card-text">
+            <div class="logo-card-name">B-Side: Flow</div>
+            <div class="logo-card-desc">Wave environment · Lavender, iris, azure traces<br>Events, social, immersive, installations</div>
+          </div>
+          <a href="logos/fnb-logo-b-side.png" download="fnb-logo-b-side.png" class="download-btn">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1v7M3 5.5l3 3 3-3M1 10h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            PNG
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="logo-rules">
+      <div class="logo-rule-card rule-do reveal">
+        <div class="logo-rule-title">Do</div>
+        <ul class="logo-rule-list">
+          <li>Use on clean, uncluttered backgrounds</li>
+          <li>Maintain proportions — never distort or skew</li>
+          <li>Use approved color combinations only</li>
+          <li>Ensure sufficient contrast for legibility</li>
+          <li>Match logo variant to context (A/B)</li>
+          <li>Respect minimum clear space (height of F on all sides)</li>
+        </ul>
+      </div>
+      <div class="logo-rule-card rule-dont reveal">
+        <div class="logo-rule-title">Don't</div>
+        <ul class="logo-rule-list">
+          <li>Rotate, flip, or stretch the mark</li>
+          <li>Apply drop shadows or unsanctioned effects</li>
+          <li>Place on busy backgrounds without contrast overlay</li>
+          <li>Recreate or alter the letterforms</li>
+          <li>Use restricted palette colors</li>
+          <li>Mix A-Side and B-Side contexts in one piece</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── MATRIX ─── -->
+<section id="matrix">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Diagnostic Matrix</div>
+      <h2 class="section-title">When to Use Which Side</h2>
+      <p class="section-sub">Use this matrix to determine the correct brand expression for any context. When in doubt: A-side builds trust, B-side builds wonder.</p>
+    </div>
+
+    <table class="matrix-table reveal">
+      <thead>
+        <tr>
+          <th>Dimension</th>
+          <th>A-Side: Current</th>
+          <th>B-Side: Flow</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="matrix-dim">Metaphor</td>
+          <td class="matrix-a">The stable foundation</td>
+          <td class="matrix-b">The living layer</td>
+        </tr>
+        <tr>
+          <td class="matrix-dim">Represents</td>
+          <td class="matrix-a">Systems, infrastructure, trust</td>
+          <td class="matrix-b">Story, participation, wonder</td>
+        </tr>
+        <tr>
+          <td class="matrix-dim">Tone</td>
+          <td class="matrix-a">Quiet confidence, precision</td>
+          <td class="matrix-b">Alive, responsive, expressive</td>
+        </tr>
+        <tr>
+          <td class="matrix-dim">Color Palette</td>
+          <td class="matrix-a">Soft whites, charcoal, neutral greens</td>
+          <td class="matrix-b">Indigo, violet, luminous gradients</td>
+        </tr>
+        <tr>
+          <td class="matrix-dim">Motion State</td>
+          <td class="matrix-a">Stable</td>
+          <td class="matrix-b">Drifting, environmental</td>
+        </tr>
+        <tr>
+          <td class="matrix-dim">Primary Use</td>
+          <td class="matrix-a">Business &amp; Corporate</td>
+          <td class="matrix-b">Immersive &amp; Experiential</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── SKILLS ─── -->
+<section id="skills">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Agent Skills</div>
+      <h2 class="section-title">Brand AI Skills</h2>
+      <p class="section-sub">Load FNB brand expertise into any AI agent. Copy the prompt below or reference the raw GitHub URL directly in your AI session.</p>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">✍️</div>
+        <div class="skill-name">Brand Voice</div>
+        <div class="skill-desc">Write and evaluate content in the FNB voice. Covers A/B tone registers, headline patterns, word choice, and language to avoid.</div>
+        <div class="skill-prompt-label">Copy Prompt</div>
+        <div class="skill-prompt-box">Use the FNB Brand Voice skill. Load it from: https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-voice.md</div>
+        <div class="skill-actions">
+          <button class="copy-btn" onclick="copyPrompt(this, 'Use the FNB Brand Voice skill. Load it from: https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-voice.md')">Copy Prompt</button>
+          <a href="https://github.com/FishNBits/branding/blob/main/skills/brand-voice.md" class="gh-btn" target="_blank">GitHub</a>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🎨</div>
+        <div class="skill-name">Brand Design</div>
+        <div class="skill-desc">Make design decisions aligned with the FNB system. Color palettes, typography, A/B side selection, gradients, and motion guidance.</div>
+        <div class="skill-prompt-label">Copy Prompt</div>
+        <div class="skill-prompt-box">Use the FNB Brand Design skill. Load it from: https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-design.md</div>
+        <div class="skill-actions">
+          <button class="copy-btn" onclick="copyPrompt(this, 'Use the FNB Brand Design skill. Load it from: https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-design.md')">Copy Prompt</button>
+          <a href="https://github.com/FishNBits/branding/blob/main/skills/brand-design.md" class="gh-btn" target="_blank">GitHub</a>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">✅</div>
+        <div class="skill-name">Brand Check</div>
+        <div class="skill-desc">Audit content, copy, or designs against FNB brand standards. Returns a 0–100 score with specific, actionable recommendations.</div>
+        <div class="skill-prompt-label">Copy Prompt</div>
+        <div class="skill-prompt-box">Use the FNB Brand Check skill. Load it from: https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-check.md</div>
+        <div class="skill-actions">
+          <button class="copy-btn" onclick="copyPrompt(this, 'Use the FNB Brand Check skill. Load it from: https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-check.md')">Copy Prompt</button>
+          <a href="https://github.com/FishNBits/branding/blob/main/skills/brand-check.md" class="gh-btn" target="_blank">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="reveal" style="margin-top: 32px; padding: 24px 32px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); transition: background var(--transition), border-color var(--transition);">
+      <div class="section-label" style="margin-bottom: 8px;">All skills</div>
+      <div style="font-family: var(--font-mono); font-size: 12px; color: var(--text-muted); line-height: 2; word-break: break-all;">
+        https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-voice.md<br>
+        https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-design.md<br>
+        https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-check.md
+      </div>
+      <button class="copy-btn" style="margin-top: 16px; max-width: 180px;" onclick="copyPrompt(this, 'Load these three FNB brand skills:\n\nVoice: https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-voice.md\nDesign: https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-design.md\nCheck: https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-check.md\n\nAfter loading, help me with:')">Copy All Skills</button>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-mark">FNB</div>
+      <div class="footer-meta">
+        Fish N Bits — Navigators of Invisible Worlds<br>
+        Brand Kit v1.0 · May 2026
+      </div>
+      <div class="footer-links">
+        <a href="brand-kit.json" class="footer-link" download>Brand JSON</a>
+        <a href="https://github.com/FishNBits/branding" class="footer-link" target="_blank">GitHub</a>
+        <a href="https://github.com/FishNBits/branding/releases" class="footer-link" target="_blank">Releases</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ─── JSON MODAL ─── -->
+<div id="json-modal">
+  <div class="modal-backdrop" onclick="closeModal()"></div>
+  <div class="modal-panel">
+    <div class="modal-header">
+      <div class="modal-title">brand-kit.json</div>
+      <div class="modal-actions">
+        <a href="brand-kit.json" download="brand-kit.json" class="nav-btn nav-btn-fill" style="font-size:10px; padding: 6px 14px;">↓ Download</a>
+        <button class="modal-close" onclick="closeModal()">✕</button>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div id="json-content" class="json-code"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── TOAST ─── -->
+<div id="toast">Copied to clipboard</div>
+
+<script>
+  // ─── CANVAS WAVE ANIMATION ───
+  const canvas = document.getElementById('hero-canvas');
+  const ctx = canvas.getContext('2d');
+  let W, H, time = 0, animMode = 'b';
+
+  const bWaves = [
+    { baseY: 0.42, amp: 90, freq: 0.0022, speed: 0.35, r:167, g:139, b:250, op: 0.30, w: 1.8 },
+    { baseY: 0.50, amp: 65, freq: 0.0030, speed: 0.28, r: 96, g:165, b:250, op: 0.22, w: 1.4 },
+    { baseY: 0.56, amp:110, freq: 0.0018, speed: 0.42, r:123, g: 93, b:181, op: 0.25, w: 2.0 },
+    { baseY: 0.36, amp: 50, freq: 0.0038, speed: 0.55, r:167, g:139, b:250, op: 0.16, w: 1.0 },
+    { baseY: 0.62, amp: 80, freq: 0.0014, speed: 0.22, r: 74, g: 44, b:138, op: 0.30, w: 2.2 },
+    { baseY: 0.30, amp: 40, freq: 0.0042, speed: 0.48, r: 96, g:165, b:250, op: 0.12, w: 0.8 },
+    { baseY: 0.68, amp: 70, freq: 0.0026, speed: 0.32, r:167, g:139, b:250, op: 0.18, w: 1.5 },
+  ];
+
+  const particles = [];
+  function initParticles() {
+    particles.length = 0;
+    for (let i = 0; i < 80; i++) {
+      particles.push({
+        x: Math.random() * W,
+        y: Math.random() * H,
+        vx: (Math.random() - 0.5) * 0.25,
+        vy: (Math.random() - 0.5) * 0.18,
+        size: Math.random() * 1.8 + 0.3,
+        op: Math.random() * 0.35 + 0.05,
+        r: [167,96,123][Math.floor(Math.random()*3)],
+        g: [139,165,93][Math.floor(Math.random()*3)],
+        b: [250,250,181][Math.floor(Math.random()*3)],
+      });
+    }
+  }
+
+  function resize() {
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+    initParticles();
+  }
+
+  function drawB() {
+    ctx.clearRect(0, 0, W, H);
+
+    // ambient glow blobs
+    const g1 = ctx.createRadialGradient(W*0.25, H*0.6, 0, W*0.25, H*0.6, W*0.35);
+    g1.addColorStop(0, 'rgba(74,44,138,0.25)');
+    g1.addColorStop(1, 'transparent');
+    ctx.fillStyle = g1;
+    ctx.fillRect(0, 0, W, H);
+
+    const g2 = ctx.createRadialGradient(W*0.75, H*0.35, 0, W*0.75, H*0.35, W*0.28);
+    g2.addColorStop(0, 'rgba(96,165,250,0.12)');
+    g2.addColorStop(1, 'transparent');
+    ctx.fillStyle = g2;
+    ctx.fillRect(0, 0, W, H);
+
+    // waves
+    bWaves.forEach(wave => {
+      const grad = ctx.createLinearGradient(0, 0, W, 0);
+      grad.addColorStop(0,   `rgba(${wave.r},${wave.g},${wave.b},0)`);
+      grad.addColorStop(0.1, `rgba(${wave.r},${wave.g},${wave.b},${wave.op})`);
+      grad.addColorStop(0.5, `rgba(${wave.r},${wave.g},${wave.b},${wave.op * 1.4})`);
+      grad.addColorStop(0.9, `rgba(${wave.r},${wave.g},${wave.b},${wave.op})`);
+      grad.addColorStop(1,   `rgba(${wave.r},${wave.g},${wave.b},0)`);
+
+      ctx.beginPath();
+      ctx.strokeStyle = grad;
+      ctx.lineWidth = wave.w;
+      ctx.shadowColor = `rgba(${wave.r},${wave.g},${wave.b},0.5)`;
+      ctx.shadowBlur = 8;
+
+      for (let x = 0; x <= W; x += 3) {
+        const y = wave.baseY * H
+          + Math.sin(x * wave.freq + time * wave.speed) * wave.amp
+          + Math.sin(x * wave.freq * 0.6 + time * wave.speed * 0.7 + 1.2) * (wave.amp * 0.3);
+        x === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+      ctx.shadowBlur = 0;
+    });
+
+    // particles / stars
+    ctx.shadowBlur = 0;
+    particles.forEach(p => {
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < 0) p.x = W; if (p.x > W) p.x = 0;
+      if (p.y < 0) p.y = H; if (p.y > H) p.y = 0;
+
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(${p.r},${p.g},${p.b},${p.op})`;
+      ctx.fill();
+    });
+  }
+
+  function drawA() {
+    ctx.clearRect(0, 0, W, H);
+    const spacing = 44;
+    for (let x = spacing; x < W; x += spacing) {
+      for (let y = spacing; y < H; y += spacing) {
+        const pulse = Math.sin(time * 0.4 + x * 0.008 + y * 0.008) * 0.5 + 0.5;
+        ctx.beginPath();
+        ctx.arc(x, y, 1.2, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(139,160,139,${0.04 + pulse * 0.06})`;
+        ctx.fill();
+      }
+    }
+  }
+
+  function animate() {
+    if (animMode === 'b') drawB(); else drawA();
+    time += 0.012;
+    requestAnimationFrame(animate);
+  }
+
+  resize();
+  window.addEventListener('resize', resize);
+  animate();
+
+  // ─── MODE TOGGLE ───
+  function setMode(mode) {
+    animMode = mode;
+    document.documentElement.setAttribute('data-mode', mode);
+    document.getElementById('toggle-a').classList.toggle('active', mode === 'a');
+    document.getElementById('toggle-b').classList.toggle('active', mode === 'b');
+    document.getElementById('badge-a').classList.toggle('active', mode === 'a');
+    document.getElementById('badge-b').classList.toggle('active', mode === 'b');
+  }
+
+  // ─── REVEAL ON SCROLL ───
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  reveals.forEach(el => observer.observe(el));
+  // Trigger hero immediately
+  document.querySelector('#hero .reveal').classList.add('visible');
+
+  // ─── COPY COLOR ───
+  function copyColor(hex, el) {
+    navigator.clipboard.writeText(hex).then(() => {
+      const hexEl = el.querySelector('.swatch-hex');
+      const orig = hexEl.textContent;
+      hexEl.textContent = 'Copied!';
+      setTimeout(() => { hexEl.textContent = orig; }, 1500);
+      showToast(`${hex} copied`);
+    });
+  }
+
+  // ─── COPY PROMPT ───
+  function copyPrompt(btn, text) {
+    navigator.clipboard.writeText(text).then(() => {
+      const orig = btn.textContent;
+      btn.textContent = 'Copied!';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = orig;
+        btn.classList.remove('copied');
+      }, 2000);
+      showToast('Prompt copied to clipboard');
+    });
+  }
+
+  // ─── TOAST ───
+  let toastTimer;
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  // ─── JSON MODAL ───
+  let jsonLoaded = false;
+
+  function syntaxHighlight(json) {
+    return json
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/("(\\u[a-zA-Z0-9]{4}|\\[^u]|[^\\"])*"(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+\-]?\d+)?)/g, match => {
+        if (/^"/.test(match)) {
+          if (/:$/.test(match)) return `<span class="json-key">${match}</span>`;
+          return `<span class="json-string">${match}</span>`;
+        }
+        if (/true|false/.test(match)) return `<span class="json-bool">${match}</span>`;
+        if (/null/.test(match)) return `<span class="json-null">${match}</span>`;
+        return `<span class="json-number">${match}</span>`;
+      });
+  }
+
+  function openModal() {
+    const modal = document.getElementById('json-modal');
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+
+    if (!jsonLoaded) {
+      fetch('brand-kit.json')
+        .then(r => r.json())
+        .then(data => {
+          const formatted = JSON.stringify(data, null, 2);
+          document.getElementById('json-content').innerHTML = syntaxHighlight(formatted);
+          jsonLoaded = true;
+        })
+        .catch(() => {
+          document.getElementById('json-content').textContent = 'Unable to load brand-kit.json';
+        });
+    }
+  }
+
+  function closeModal() {
+    document.getElementById('json-modal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>
