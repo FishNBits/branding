@@ -2,15 +2,29 @@
 
 **Fish N Bits — Navigators of Invisible Worlds**
 
-Official brand kit and identity system for Fish N Bits (FNB). v1.0
-
 ---
 
 ## Brand Kit Page
 
-🌐 **[fishnbits.github.io/branding](https://fishnbits.github.io/branding)**
+### [fishnbits.github.io/branding](https://fishnbits.github.io/branding/)
 
-An interactive single-page brand reference with live color palettes, typography specimens, logo downloads, the full diagnostic matrix, and agent skill prompts. Toggle between A-Side (Structure) and B-Side (Flow) to see how the two expressions of the brand come alive.
+Interactive brand reference with live color palettes, typography specimens, logo downloads, the diagnostic matrix, and agent skill prompts. Toggle between A-Side (Structure) and B-Side (Flow) to experience both expressions of the brand.
+
+---
+
+## Documentation
+
+| | |
+|-|-|
+| [Brand Overview](./docs/brand/overview.md) | Philosophy, pillars, and design origins |
+| [Identity System](./docs/brand/identity.md) | A-Side (Current) vs B-Side (Flow) in full |
+| [Color System](./docs/brand/colors.md) | Palettes, gradients, tokens, restricted colors |
+| [Typography](./docs/brand/typography.md) | DM Sans, DM Mono, type scale and principles |
+| [Logo Usage](./docs/brand/logos.md) | Logo variations, clear space, do/don't rules |
+| [Motion Language](./docs/brand/motion.md) | Stable vs drifting motion states |
+| [Brand Voice](./docs/brand/voice.md) | A/B voice registers, guidelines, examples |
+| [brand-kit.json Reference](./docs/usage/brand-kit-json.md) | JSON schema, fields, code examples |
+| [Agent Skills Guide](./docs/usage/agent-skills.md) | How to use the AI brand skills |
 
 ---
 
@@ -18,18 +32,28 @@ An interactive single-page brand reference with live color palettes, typography 
 
 ```
 /
-├── index.html          # Interactive brand kit page (GitHub Pages)
-├── brand-kit.json      # Complete brand system as machine-readable JSON
+├── index.html                        # Interactive brand kit (GitHub Pages)
+├── brand-kit.json                    # Complete brand system as JSON
 ├── logos/
-│   ├── fnb-logo-a-side.png   # A-Side: Current — dark background, white mark
-│   └── fnb-logo-b-side.png   # B-Side: Flow — wave environment, immersive
+│   ├── fnb-logo-a-side.png           # A-Side: Current logo
+│   └── fnb-logo-b-side.png           # B-Side: Flow logo
 ├── skills/
-│   ├── README.md             # Skills overview and usage guide
-│   ├── brand-voice.md        # Agent skill: FNB voice and copy
-│   ├── brand-design.md       # Agent skill: visual system decisions
-│   └── brand-check.md        # Agent skill: brand audit (0–100 score)
-└── .github/workflows/
-    └── pages.yml             # Auto-deploy to GitHub Pages
+│   ├── README.md                     # Skills overview and usage
+│   ├── brand-voice.md                # Agent skill: voice and copy
+│   ├── brand-design.md               # Agent skill: visual system decisions
+│   └── brand-check.md                # Agent skill: brand audit (0–100)
+└── docs/
+    ├── brand/                        # Brand system documentation
+    │   ├── overview.md
+    │   ├── identity.md
+    │   ├── colors.md
+    │   ├── typography.md
+    │   ├── logos.md
+    │   ├── motion.md
+    │   └── voice.md
+    └── usage/                        # Tooling and integration guides
+        ├── brand-kit-json.md
+        └── agent-skills.md
 ```
 
 ---
@@ -37,20 +61,31 @@ An interactive single-page brand reference with live color palettes, typography 
 ## Quick Start
 
 ### Download Assets
-See the [latest release](https://github.com/FishNBits/branding/releases/latest) to download:
-- `brand-kit.json` — Complete brand data (for agents and internal systems)
+See the [latest release](https://github.com/FishNBits/branding/releases/latest):
+- `brand-kit.json` — complete brand data
 - `fnb-logo-a-side.png` — A-Side logo
 - `fnb-logo-b-side.png` — B-Side logo
+- `fnb-logos-v1.0.zip` — logos bundled
+- `fnb-skills-v1.0.zip` — all skills bundled
 
 ### Use Agent Skills
 Load FNB brand expertise into any AI agent:
 
 ```
-Load this FNB brand skill and help me with copy:
+Use the FNB Brand Voice skill. Load it from:
 https://raw.githubusercontent.com/FishNBits/branding/main/skills/brand-voice.md
 ```
 
-See [`/skills/README.md`](./skills/README.md) for all available skills and usage patterns.
+See the [Agent Skills Guide](./docs/usage/agent-skills.md) for all skills and usage patterns.
+
+### Use the JSON
+```javascript
+const brand = await fetch(
+  'https://raw.githubusercontent.com/FishNBits/branding/main/brand-kit.json'
+).then(r => r.json());
+```
+
+See the [brand-kit.json Reference](./docs/usage/brand-kit-json.md) for the full schema.
 
 ---
 
@@ -81,6 +116,8 @@ FNB operates through **One Identity, Two Expressions**:
 
 ## License
 
-Brand assets are proprietary to Fish N Bits. All rights reserved.
+**Code** (HTML, JSON, documentation): [MIT License](./LICENSE)
 
-Skill documents are available for use by FNB team members and authorized partners.
+**Brand Assets** (logos, mark, identity system): Copyright © 2026 Fish N Bits. All rights reserved.
+
+See [LICENSE](./LICENSE) for the full terms.
