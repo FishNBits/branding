@@ -8,7 +8,7 @@
 
 ### [fishnbits.github.io/branding](https://fishnbits.github.io/branding/)
 
-Interactive brand reference with live color palettes, typography specimens, logo downloads, the diagnostic matrix, and agent skill prompts. Toggle between A-Side (Structure) and B-Side (Flow) to experience both expressions of the brand.
+Interactive v1.1 brand reference with live color palettes, typography specimens, logo guidance, voice, motion, and the diagnostic matrix. Toggle between A-Side (Current) and B-Side (Flow) to experience both expressions of the brand.
 
 ---
 
@@ -65,8 +65,8 @@ See the [latest release](https://github.com/FishNBits/branding/releases/latest):
 - `brand-kit.json` — complete brand data
 - `fnb-logo-a-side.png` — A-Side logo
 - `fnb-logo-b-side.png` — B-Side logo
-- `fnb-logos-v1.0.zip` — logos bundled
-- `fnb-skills-v1.0.zip` — all skills bundled
+- `fnb-logos-v1.1.zip` — logos bundled
+- `fnb-skills-v1.1.zip` — all skills bundled
 
 ### Use Agent Skills
 Load FNB brand expertise into any AI agent:
@@ -98,7 +98,7 @@ FNB operates through **One Identity, Two Expressions**:
 | **Character** | Structure / Signal | Movement / Experience |
 | **Represents** | Systems, trust, infrastructure | Story, wonder, worldbuilding |
 | **Tone** | Quiet confidence, precision | Alive, expressive, discoverable |
-| **Colors** | Soft whites, charcoal, sage | Indigo, violet, luminous gradients |
+| **Colors** | Soft whites, charcoal, sage | Indigo, violet, luminous gradients, electric accents |
 | **Motion** | Stable | Drifting, environmental |
 | **Use for** | Business & Corporate | Immersive & Experiential |
 

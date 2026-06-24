@@ -82,7 +82,7 @@ Story, participation, audiences, worldbuilding, curiosity.
 Alive, responsive, expressive, discoverable. Wonder without chaos.
 
 ### Color Palette
-Subtle, luminous gradients: indigo, violet, and soft blue. Continuous, flowing, organic. Never harsh, never neon.
+Subtle, luminous gradients: indigo, violet, and soft blue. Contextual Pulse Magenta, Coral, and Amber accents add controlled energy for glitch states, social content, and late-night programming. Continuous, flowing, organic. Never harsh, never neon.
 
 | Token | Hex | Role |
 |-------|-----|------|
@@ -91,6 +91,8 @@ Subtle, luminous gradients: indigo, violet, and soft blue. Continuous, flowing, 
 | Lavender | `#A78BFA` | Highlight, glow |
 | Azure | `#60A5FA` | Blue accent, flow traces |
 | Mist | `#E8E4F4` | Text on dark backgrounds |
+
+The v1.1 Flow expansion adds Pulse Magenta (`#FF2D9B`), Coral (`#FF6B5D`), and Amber (`#FFB23E`). Layer them over the indigo base as accents and glow; never use them as flat, full-surface fills.
 
 ### Motion State
 **Drifting, environmental.** Movement that breathes. Traces that connect invisible worlds. The environment is alive — not performing, but being.
@@ -117,7 +119,7 @@ Use this matrix to determine which expression to apply for any given context.
 | **Metaphor** | The stable foundation | The living layer |
 | **Represents** | Systems, infrastructure, trust | Story, participation, wonder |
 | **Tone** | Quiet confidence, precision | Alive, responsive, expressive |
-| **Color Palette** | Soft whites, charcoal, neutral greens | Indigo, violet, luminous gradients |
+| **Color Palette** | Soft whites, charcoal, neutral greens | Indigo, violet, luminous gradients, contextual electric accents |
 | **Motion State** | Stable | Drifting, environmental |
 | **Primary Use** | Business & Corporate | Immersive & Experiential |
 

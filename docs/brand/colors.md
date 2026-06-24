@@ -46,7 +46,7 @@ Neutral, structural tones that communicate confidence without coldness. Breathab
 
 ## B-Side Palette: Luminous Gradients
 
-Subtle, luminous gradients with ambient depth. Colors flow continuously — indigo through violet into azure. Never harsh, never neon.
+Subtle, luminous gradients with ambient depth. Colors flow continuously — indigo through violet into azure. Warm electric accents extend the system for select high-energy moments without becoming harsh or neon.
 
 | Name | Hex | RGB | Token | Role |
 |------|-----|-----|-------|------|
@@ -59,6 +59,18 @@ Subtle, luminous gradients with ambient depth. Colors flow continuously — indi
 | Azure | `#60A5FA` | 96, 165, 250 | `b-azure` | Blue accent, flow traces |
 | Mist | `#E8E4F4` | 232, 228, 244 | `b-mist` | Text on dark backgrounds |
 
+### Flow Expansion: Electric Accents
+
+Introduced in v1.1 for high-energy B-Side moments: glitch states, social content, and late-night programming.
+
+| Name | Hex | RGB | Token | Role |
+|------|-----|-----|-------|------|
+| Pulse Magenta | `#FF2D9B` | 255, 45, 155 | `b-pulse-magenta` | High-energy accent, glow, glitch states |
+| Coral | `#FF6B5D` | 255, 107, 93 | `b-coral` | Warm accent, social and event moments |
+| Amber | `#FFB23E` | 255, 178, 62 | `b-amber` | Warm highlight, ambient glow |
+
+Layer these colors over the indigo base. Use them as accents and glow, never as flat fills across whole surfaces.
+
 ### B-Side Usage Rules
 
 - **Void is the default canvas.** Deep for surfaces that need separation.
@@ -66,6 +78,7 @@ Subtle, luminous gradients with ambient depth. Colors flow continuously — indi
 - **Gradients flow organically.** No hard color stops. Colors blend continuously, as if the background is alive.
 - **Lavender and Azure work together** — use Lavender for warmth, Azure for energy. Avoid both at full opacity simultaneously.
 - **Shadow and glow** should use the palette colors, not pure black or white. Violet glows (`rgba(74,44,138,0.4)`) work well for depth.
+- **Electric accents are contextual.** Reserve Pulse Magenta, Coral, and Amber for high-energy B-Side work; they do not replace the core palette.
 
 ### B-Side Gradient Specifications
 
@@ -79,6 +92,11 @@ background: linear-gradient(135deg, #080612 0%, #1E1040 40%, #4A2C8A 70%, #60A5F
 background:
   radial-gradient(ellipse at 30% 60%, rgba(74,44,138,0.4) 0%, transparent 60%),
   radial-gradient(ellipse at 70% 30%, rgba(96,165,250,0.2) 0%, transparent 50%);
+```
+
+**Flow Chaos** — high-energy and glitch contexts
+```css
+background: linear-gradient(115deg, #FF2D9B 0%, #7B5DB5 45%, #60A5FA 75%, #FFB23E 100%);
 ```
 
 **Iris Sweep** — horizontal banners, dividers, section separators
@@ -104,6 +122,9 @@ background: linear-gradient(90deg,
   --color-accent:      #7B5DB5;
   --color-vivid:       #A78BFA;
   --color-blue:        #60A5FA;
+  --color-pulse:       #FF2D9B;
+  --color-coral:       #FF6B5D;
+  --color-amber:       #FFB23E;
 }
 ```
 
@@ -111,7 +132,7 @@ background: linear-gradient(90deg,
 
 ## Restricted Colors
 
-These colors are explicitly prohibited in all FNB applications.
+These oversaturated colors are explicitly prohibited in all FNB applications. The sanctioned electric accents above are deliberately warmer and more controlled.
 
 | Color | Hex | Reason |
 |-------|-----|--------|

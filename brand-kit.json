@@ -3,8 +3,8 @@
     "name": "Fish N Bits",
     "abbreviation": "FNB",
     "tagline": "Navigators of Invisible Worlds",
-    "version": "1.0",
-    "released": "2026-05",
+    "version": "1.1",
+    "released": "2026-06",
     "repository": "https://github.com/FishNBits/branding"
   },
   "philosophy": {
@@ -137,7 +137,7 @@
     },
     "b-side": {
       "name": "Luminous Gradients",
-      "description": "Subtle, luminous gradients. Indigo to violet with ambient depth. Continuous, flowing organic. Avoid oversaturated neon.",
+      "description": "Subtle, luminous gradients with contextual warm electric accents. Indigo to violet provides ambient depth; Pulse Magenta, Coral, and Amber add controlled energy in high-energy B-side moments. Avoid oversaturated neon.",
       "palette": [
         {
           "name": "Void",
@@ -196,6 +196,33 @@
           "usage": "Primary text on dark backgrounds"
         }
       ],
+      "electricAccents": {
+        "introduced": "1.1",
+        "description": "Warm electric tones for high-energy B-side moments such as glitch states, social content, and late-night programming. Layer over the indigo base as accents and glow; never use as flat, full-surface fills.",
+        "palette": [
+          {
+            "name": "Pulse Magenta",
+            "token": "b-pulse-magenta",
+            "hex": "#FF2D9B",
+            "rgb": "255, 45, 155",
+            "usage": "High-energy accent, glow, glitch states"
+          },
+          {
+            "name": "Coral",
+            "token": "b-coral",
+            "hex": "#FF6B5D",
+            "rgb": "255, 107, 93",
+            "usage": "Warm accent, social and event moments"
+          },
+          {
+            "name": "Amber",
+            "token": "b-amber",
+            "hex": "#FFB23E",
+            "rgb": "255, 178, 62",
+            "usage": "Warm highlight, ambient glow"
+          }
+        ]
+      },
       "gradients": [
         {
           "name": "Flow Primary",
@@ -206,6 +233,11 @@
           "name": "Flow Ambient",
           "description": "Radial ambient depth glow — used for B-side atmospheric backgrounds",
           "css": "radial-gradient(ellipse at 30% 60%, rgba(74,44,138,0.4) 0%, transparent 60%), radial-gradient(ellipse at 70% 30%, rgba(96,165,250,0.2) 0%, transparent 50%)"
+        },
+        {
+          "name": "Flow Chaos",
+          "description": "High-energy gradient for B-side glitch states, social content, and late-night programming",
+          "css": "linear-gradient(115deg, #FF2D9B 0%, #7B5DB5 45%, #60A5FA 75%, #FFB23E 100%)"
         },
         {
           "name": "Iris Sweep",
@@ -411,7 +443,7 @@
       {
         "name": "Color Palette",
         "a-side": "Soft whites, charcoal, neutral greens",
-        "b-side": "Indigo, violet, subtle luminous gradients"
+        "b-side": "Indigo, violet, luminous gradients, contextual electric accents"
       },
       {
         "name": "Motion State",

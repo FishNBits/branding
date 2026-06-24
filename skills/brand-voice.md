@@ -2,7 +2,7 @@
 
 > **Fish N Bits — Navigators of Invisible Worlds**
 > Agent skill for writing and evaluating content in the FNB voice.
-> Version 1.0 | https://github.com/FishNBits/branding
+> Version 1.1 | https://github.com/FishNBits/branding
 
 ---
 

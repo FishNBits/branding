@@ -2,7 +2,7 @@
 
 > **Fish N Bits — Navigators of Invisible Worlds**
 > Agent skill for making design decisions aligned with the FNB system.
-> Version 1.0 | https://github.com/FishNBits/branding
+> Version 1.1 | https://github.com/FishNBits/branding
 
 ---
 
@@ -67,12 +67,25 @@ FNB's visual identity operates through two complementary layers. Always determin
 | Azure | `#60A5FA` | `b-azure` | Blue accent, energy, flow traces |
 | Mist | `#E8E4F4` | `b-mist` | Primary text on dark backgrounds |
 
+### Flow Expansion: Electric Accents
+
+Use only for high-energy B-Side moments such as glitch states, social content, and late-night programming.
+
+| Name | Hex | Token | Usage |
+|------|-----|-------|-------|
+| Pulse Magenta | `#FF2D9B` | `b-pulse-magenta` | High-energy accent, glow, glitch states |
+| Coral | `#FF6B5D` | `b-coral` | Warm accent, social and event moments |
+| Amber | `#FFB23E` | `b-amber` | Warm highlight, ambient glow |
+
+Layer these colors over the indigo base as accents and glow. Never use them as flat fills across whole surfaces.
+
 **B-Side Color Rules:**
 - Backgrounds always dark — Void as the primary canvas
 - Gradients flow continuously — no hard stops, organic blending
 - Lavender and Azure for highlights; never simultaneously at full opacity
 - Text in Mist for legibility — pure white reads too stark
 - Indigo to Violet is the core gradient direction
+- Electric accents extend the palette for specific high-energy contexts; they do not replace the core gradient direction
 
 ### B-Side Gradients
 
@@ -84,6 +97,9 @@ background: linear-gradient(135deg, #080612 0%, #1E1040 40%, #4A2C8A 70%, #60A5F
 background:
   radial-gradient(ellipse at 30% 60%, rgba(74,44,138,0.4) 0%, transparent 60%),
   radial-gradient(ellipse at 70% 30%, rgba(96,165,250,0.2) 0%, transparent 50%);
+
+/* Flow Chaos — high-energy / glitch contexts */
+background: linear-gradient(115deg, #FF2D9B 0%, #7B5DB5 45%, #60A5FA 75%, #FFB23E 100%);
 
 /* Iris Sweep — horizontal banners */
 background: linear-gradient(90deg, transparent 0%, #4A2C8A 30%, #7B5DB5 60%, #60A5FA 80%, transparent 100%);

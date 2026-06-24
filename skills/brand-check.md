@@ -2,7 +2,7 @@
 
 > **Fish N Bits — Navigators of Invisible Worlds**
 > Agent skill for auditing content and designs against FNB brand standards.
-> Version 1.0 | https://github.com/FishNBits/branding
+> Version 1.1 | https://github.com/FishNBits/branding
 
 ---
 
@@ -72,12 +72,15 @@ The audit will return a score (0–100), a category breakdown, and specific reco
 ### 2. Visual Identity (25 points)
 
 **Check for:**
-- [ ] Colors drawn from the correct side palette (A-Side structural tones or B-Side luminous gradients)
+- [ ] Colors drawn from the correct side palette (A-Side structural tones or B-Side luminous gradients and sanctioned electric accents)
 - [ ] No restricted palette colors present (no neon hot pink, electric yellow, aggressive cyan, neon green)
 - [ ] Typography: DM Sans primary, DM Mono for technical content
 - [ ] Light weights (300/400) used for headings, not heavy/bold weights
 - [ ] Sufficient spacing and breathing room
 - [ ] Gradient usage: only in B-Side contexts, organic/flowing not harsh
+- [ ] Pulse Magenta, Coral, and Amber appear only as B-Side accents or glow over the indigo base, not as flat full-surface fills
+
+Sanctioned v1.1 electric accents: Pulse Magenta `#FF2D9B`, Coral `#FF6B5D`, Amber `#FFB23E`.
 
 **Deductions:**
 - -12 for any restricted color palette usage
@@ -160,7 +163,7 @@ Produce your audit in this format:
 3. [Third priority]
 
 ---
-*Assessed against FNB Brand Kit v1.0*
+*Assessed against FNB Brand Kit v1.1*
 ```
 
 ---
@@ -188,7 +191,7 @@ Use this to calibrate side alignment:
 | Metaphor | The stable foundation | The living layer |
 | Represents | Systems, infrastructure, trust | Story, participation, wonder |
 | Tone | Quiet confidence, precision | Alive, responsive, expressive |
-| Color Palette | Soft whites, charcoal, neutral greens | Indigo, violet, luminous gradients |
+| Color Palette | Soft whites, charcoal, neutral greens | Indigo, violet, luminous gradients, contextual electric accents |
 | Motion State | Stable | Drifting, environmental |
 | Primary Use | Business & Corporate | Immersive & Experiential |
 

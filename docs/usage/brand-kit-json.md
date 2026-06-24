@@ -4,7 +4,7 @@ The `brand-kit.json` file is the machine-readable version of the complete FNB br
 
 **File:** [`brand-kit.json`](../../brand-kit.json)
 **Download:** [Latest Release](https://github.com/FishNBits/branding/releases/latest)
-**View interactively:** [Brand Kit Page → "Brand JSON" button](https://fishnbits.github.io/branding/)
+**View interactively:** [Brand Kit Page → `brand-kit.json` button](https://fishnbits.github.io/branding/)
 
 ---
 
@@ -20,7 +20,7 @@ brand-kit.json
 │       └── b-side     Flow: character, tone, applications, rules
 ├── colors
 │   ├── a-side         Structural tones palette (7 colors with hex, RGB, token, usage)
-│   ├── b-side         Luminous gradient palette (8 colors + gradient specs)
+│   ├── b-side         Luminous palette (8 core colors + electric accents + gradients)
 │   └── restricted     Colors to avoid + rationale
 ├── typography         Type families, scale, weights, principles
 ├── logos              Variations, file paths, usage rules
@@ -41,8 +41,8 @@ brand-kit.json
   "name": "Fish N Bits",
   "abbreviation": "FNB",
   "tagline": "Navigators of Invisible Worlds",
-  "version": "1.0",
-  "released": "2026-05",
+  "version": "1.1",
+  "released": "2026-06",
   "repository": "https://github.com/FishNBits/branding"
 }
 ```
@@ -72,6 +72,10 @@ Each gradient entry:
   "css": "linear-gradient(135deg, #080612 0%, #1E1040 40%, #4A2C8A 70%, #60A5FA 100%)"
 }
 ```
+
+### `colors.b-side.electricAccents`
+
+The v1.1 Flow expansion adds three contextual accents for high-energy B-Side work. Each entry uses the same color shape as the core palette. These colors are for accents and glow over the indigo base, not full-surface fills.
 
 ### `diagnosticMatrix.dimensions`
 
@@ -183,7 +187,7 @@ Object.entries(brandKit.typography.primary.weights).forEach(([name, value]) => {
 
 The JSON file is versioned alongside the repository. Check `brand.version` to confirm you're working with the correct version. Breaking changes (e.g., renamed keys) will increment the major version.
 
-Current version: `1.0`
+Current version: `1.1`
 
 ---
 
